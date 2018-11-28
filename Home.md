@@ -8,14 +8,17 @@ Scrape progress table (total of 52,022 pages...):
 |Mac|50300-52021|
 |Mac (in progress)|42700-50299|
 
-** Alan's timing notes:**  
-* 3.6 m for 31-50
-* 11.3 m for 51-100
-* 30.3 m for 101-200
-* 30.3 m for 201-300
+**Alan's timing notes:**  
 
+|Time|m/h|Pages|
+|:------:|:---:|:---------------:|
+|3.6|m|31-50|
+|11.3|m|51-100|
+|30.3|m|101-200|
+30.3|m|201-300|
+6.67|h|301-1500
 
-** Mac's timing notes **
+**Mac's timing notes **
 * 59 s for 52020-52021
 * 2.3 m for 52015-52019
 * 44 s for 52014

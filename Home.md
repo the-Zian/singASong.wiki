@@ -5,7 +5,7 @@ Scrape progress table (total of 52,022 pages...):
 ||Pages scraped|
 |:-------|:-------:|
 |Alan|1-100|
-|Mac|52013-52021|
+|Mac|51950-52021|
 
 
 ** Alan's timing notes:**  

@@ -5,7 +5,7 @@ Scrape progress table (total of 52,022 pages...):
 ||Pages scraped|
 |:-------|:-------:|
 |Alan|1-100|
-|Mac|51800-52021|
+|Mac|51600-52021|
 
 
 ** Alan's timing notes:**  
@@ -22,3 +22,7 @@ Scrape progress table (total of 52,022 pages...):
 * 13.4 m for 51880-51909
 * 18.6 m for 51840-51879
 * 19.9 m for 51800-51839
+* 39.0 m for 51750-51799
+* 39.0 m for 51700-51749
+* 37.8 m for 51650-51699
+* 37.5 m for 51600-51649

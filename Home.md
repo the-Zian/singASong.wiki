@@ -10,3 +10,7 @@ Scrape progress table (total of 52,022 pages...):
 
 ** Alan's timing notes:**  
 * 3.6 minutes for 31-50
+
+
+** Mac's timing notes **
+* 59 s for 52020-52021

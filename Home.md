@@ -4,12 +4,13 @@ Scrape progress table (total of 52,022 pages...):
 
 ||Pages scraped|
 |:-------|:-------:|
-|Alan|1-50|
+|Alan|1-100|
 |Mac|52013-52021|
 
 
 ** Alan's timing notes:**  
 * 3.6 minutes for 31-50
+* 11.3 minutes for 51-100
 
 
 ** Mac's timing notes **

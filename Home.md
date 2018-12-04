@@ -6,8 +6,8 @@ Scrape progress table (total of 52,022 pages...):
 |:-------|:-------:|
 |Alan|1-4000, 8001-8500, 20000-21100|
 |Alan (ip) |10001-10500, 15001-15500|
-|Mac|25000-26899, 46800-52021|
-|Mac (in progress)|26900-27650|
+|Mac|25000-27649, 46800-52021|
+|Mac (in progress)|32000-32749|
 
 **Alan's timing notes:**  
 
